@@ -1,0 +1,9 @@
+DynamicWeather Beta 2.6
+
+Changes:
+- Updated GitHub-ready project structure.
+- Added release packaging tools.
+- Added GitHub updater/download helper scripts.
+- Updated version metadata.
+
+Download the release package from the GitHub Releases page.

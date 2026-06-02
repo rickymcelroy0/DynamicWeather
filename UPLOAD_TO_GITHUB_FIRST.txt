@@ -1,0 +1,33 @@
+DYNAMICWEATHER - SIMPLE GITHUB UPLOAD STEPS
+
+Your GitHub repository is:
+https://github.com/rickymcelroy0/DynamicWeather
+
+EASIEST METHOD: GitHub Desktop
+
+1. Download and open GitHub Desktop.
+2. Sign in to GitHub.
+3. Click File > Clone repository.
+4. Choose URL.
+5. Paste:
+   https://github.com/rickymcelroy0/DynamicWeather.git
+6. Choose a local folder, then click Clone.
+7. Open this upload package and copy EVERYTHING inside it into the cloned DynamicWeather folder.
+8. Go back to GitHub Desktop.
+9. It should show all the new files.
+10. At the bottom left, type this summary:
+    Initial DynamicWeather source upload
+11. Click Commit to main.
+12. Click Push origin.
+
+DONE. Your project source is now on GitHub.
+
+DO NOT upload build/ folders or installer ZIPs into the source repository.
+Those go into GitHub Releases later.
+
+After the first upload, future updates are easier:
+1. Change your files.
+2. Open GitHub Desktop.
+3. Type a short summary of what changed.
+4. Click Commit to main.
+5. Click Push origin.

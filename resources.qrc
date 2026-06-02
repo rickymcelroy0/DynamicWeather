@@ -1,0 +1,67 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+    </qresource>
+    <qresource prefix="/code">
+        <file alias="data-loader.js">code/data-loader.js</file>
+        <file alias="model-utils.js">code/model-utils.js</file>
+        <file alias="unit-utils.js">code/unit-utils.js</file>
+    </qresource>
+    <qresource prefix="/libweather">
+        <file alias="ConfigUnitComboBox.qml">libweather/ConfigUnitComboBox.qml</file>
+        <file alias="ConfigUnits.qml">libweather/ConfigUnits.qml</file>
+        <file alias="DisplayUnits.qml">libweather/DisplayUnits.qml</file>
+        <file alias="WeatherData.qml">libweather/WeatherData.qml</file>
+    </qresource>
+    <qresource prefix="/libweather/providers">
+        <file alias="MetNo.qml">libweather/providers/MetNo.qml</file>
+    </qresource>
+    <qresource prefix="/images">
+        <file alias="DailyForecastView.qml">images/DailyForecastView.qml</file>
+        <file alias="DetailsView.qml">images/DetailsView.qml</file>
+        <file alias="First_Quarter.png">images/First_Quarter.png</file>
+        <file alias="Full_Moon.png">images/Full_Moon.png</file>
+        <file alias="Images.qml">images/Images.qml</file>
+        <file alias="Last_Quarter.png">images/Last_Quarter.png</file>
+        <file alias="Moon.qml">images/Moon.qml</file>
+        <file alias="New_Moon.png">images/New_Moon.png</file>
+        <file alias="NextForecastView.qml">images/NextForecastView.qml</file>
+        <file alias="WLabel.qml">images/WLabel.qml</file>
+        <file alias="Waning_Crescent.png">images/Waning_Crescent.png</file>
+        <file alias="Waning_Gibbous.png">images/Waning_Gibbous.png</file>
+        <file alias="Waxing_Crescent.png">images/Waxing_Crescent.png</file>
+        <file alias="Waxing_Gibbous.png">images/Waxing_Gibbous.png</file>
+        <file alias="title.png">images/title.png</file>
+        <file alias="undefined.png">images/undefined.png</file>
+        <file alias="weather-clear-night.png">images/weather-clear-night.png</file>
+        <file alias="weather-clear.png">images/weather-clear.png</file>
+        <file alias="weather-clouds-night.png">images/weather-clouds-night.png</file>
+        <file alias="weather-clouds.png">images/weather-clouds.png</file>
+        <file alias="weather-few-clouds-night.png">images/weather-few-clouds-night.png</file>
+        <file alias="weather-few-clouds.png">images/weather-few-clouds.png</file>
+        <file alias="weather-fog.png">images/weather-fog.png</file>
+        <file alias="weather-freezing-rain.png">images/weather-freezing-rain.png</file>
+        <file alias="weather-icon.png">images/weather-icon.png</file>
+        <file alias="weather-many-clouds-wind.png">images/weather-many-clouds-wind.png</file>
+        <file alias="weather-many-clouds.png">images/weather-many-clouds.png</file>
+        <file alias="weather-none-available.png">images/weather-none-available.png</file>
+        <file alias="weather-not-available.png">images/weather-not-available.png</file>
+        <file alias="weather-overcast.png">images/weather-overcast.png</file>
+        <file alias="weather-severe-alert.png">images/weather-severe-alert.png</file>
+        <file alias="weather-showers-scattered-night.png">images/weather-showers-scattered-night.png</file>
+        <file alias="weather-showers-scattered.png">images/weather-showers-scattered.png</file>
+        <file alias="weather-showers-storm.png">images/weather-showers-storm.png</file>
+        <file alias="weather-showers.png">images/weather-showers.png</file>
+        <file alias="weather-snow-rain.png">images/weather-snow-rain.png</file>
+        <file alias="weather-snow-scattered.png">images/weather-snow-scattered.png</file>
+        <file alias="weather-snow.png">images/weather-snow.png</file>
+        <file alias="weather-storm.png">images/weather-storm.png</file>
+        <file alias="weather-wind.png">images/weather-wind.png</file>
+    </qresource>
+    <qresource prefix="/assets/branding">
+        <file alias="dynamicweather-icon.png">assets/branding/dynamicweather-icon.png</file>
+        <file alias="dynamicweather-logo.svg">assets/branding/dynamicweather-logo.svg</file>
+        <file alias="dynamicweather-hero-logo.jpg">assets/branding/dynamicweather-hero-logo.jpg</file>
+        <file alias="dynamicweather-logo.png">assets/branding/dynamicweather-logo.png</file>
+    </qresource>
+</RCC>

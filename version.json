@@ -1,0 +1,19 @@
+{
+  "app": "DynamicWeather",
+  "latest_version": "2.6 beta",
+  "latest_build": 260,
+  "channel": "beta",
+  "release_date": "2026-06-02",
+  "download_url": "https://raw.githubusercontent.com/rickymcelroy0/-Home-Financial/main/DynamicWeather-Beta-2.6.zip",
+  "release_notes": [
+    "Updated branding to Beta 2.6 Build 260",
+    "Cleaned the Updates window so it is separate from the Tools drawer",
+    "Fixed updater helper path detection for /opt/DynamicWeather",
+    "Updater now opens xterm correctly for sudo authentication",
+    "Updater helper now logs to /tmp/dynamicweather-update.log and validates ZIP downloads",
+    "Cleaned MetNo provider debug leftovers",
+    "Fixed currentPlace and sunRiseSetFlag standalone Qt issues",
+    "Improved GitHub raw update ZIP handling"
+  ],
+  "message": "DynamicWeather Beta 2.6 is available."
+}

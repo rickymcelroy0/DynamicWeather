@@ -1,0 +1,19 @@
+<svg width="720" height="220" viewBox="0 0 720 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#69E6FF"/>
+      <stop offset="0.55" stop-color="#6B7CFF"/>
+      <stop offset="1" stop-color="#B965FF"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="18" y="18" width="184" height="184" rx="46" fill="#071323" stroke="url(#sky)" stroke-width="4"/>
+  <circle cx="95" cy="82" r="34" fill="#FFD76A" filter="url(#glow)"/>
+  <path d="M64 137c14-24 49-29 69-10 10-15 35-12 42 5 22 2 34 17 30 35H50c-9-20-1-30 14-30z" fill="#EAF8FF" opacity="0.94"/>
+  <path d="M137 112l-24 47h25l-16 42 49-61h-27l19-28h-26z" fill="#7CF7FF" filter="url(#glow)"/>
+  <text x="232" y="103" font-size="54" font-weight="800" font-family="Inter, SF Pro Display, Arial, sans-serif" fill="#F3FBFF">DynamicWeather</text>
+  <text x="236" y="148" font-size="24" font-weight="600" font-family="Inter, SF Pro Text, Arial, sans-serif" fill="#9FEFFF">Beta 2.0 • Weather that feels alive</text>
+</svg>
